@@ -1,6 +1,6 @@
 # 🗂️ TaskManager — Modern Full-Stack Task Management App
 
-A production-ready, full-stack Task Manager built with **React**, **Node.js**, **PostgreSQL**, **Prisma**, and **Docker** — designed to be deployed on an **AWS EC2** instance.
+A full-stack task management application built with **React**, **Node.js**, **PostgreSQL**, **Prisma**, and **Docker** — designed to be deployed on an **AWS EC2** instance.
 
 > Built as a hands-on project to practice full-stack development, REST APIs, Docker, and cloud deployment.
 
@@ -118,7 +118,7 @@ model Task {
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/task-manager-app.git
+git clone https://github.com/dulshanchamika/task-manager-app.git
 cd task-manager-app
 ```
 
@@ -187,7 +187,7 @@ To enable automated deployment, add these secrets to your GitHub repository:
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/task-manager-app.git
+git clone https://github.com/dulshanchamika/task-manager-app.git
 cd task-manager-app
 
 # 2. (Optional) Override credentials in .env
@@ -312,7 +312,7 @@ docker compose version
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/task-manager-app.git
+git clone https://github.com/dulshanchamika/task-manager-app.git
 cd task-manager-app
 
 # Create production environment file
